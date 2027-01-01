@@ -1,0 +1,104 @@
+{
+  "updatedAt": "2027-01-01T20:10:00+09:00",
+  "items": [
+    {
+      "name": "바닷물",
+      "aliases": "바물",
+      "category": "재료",
+      "price": 10.33,
+      "minPrice": 9.71,
+      "maxPrice": 11.0,
+      "note": "2027-01-01 저녁 시세 (판매 평균 10.33 / 매입 평균 9.71, 최고 매입 11.0 한정)"
+    },
+    {
+      "name": "낙화참",
+      "aliases": "낙참",
+      "category": "스킬북",
+      "price": 125.0,
+      "minPrice": null,
+      "maxPrice": null,
+      "note": "2026-12-13 참고 가치표 기준 (재확인 필요)"
+    },
+    {
+      "name": "골드 (1M)",
+      "aliases": "돈,100만골드",
+      "category": "재화",
+      "price": 30.0,
+      "minPrice": 28.0,
+      "maxPrice": 34.0,
+      "note": "2026-12 참고 시세 (1M = 28~34강방)"
+    },
+    {
+      "name": "심연의 끝",
+      "aliases": "심끝",
+      "category": "무기",
+      "price": 0.0,
+      "minPrice": null,
+      "maxPrice": null,
+      "note": "강화·품질별 편차 큼 (직접 입력 권장)"
+    },
+    {
+      "name": "망집",
+      "aliases": "망집",
+      "category": "무기",
+      "price": 0.0,
+      "minPrice": null,
+      "maxPrice": null,
+      "note": "강화·품질별 편차 큼 (직접 입력 권장)"
+    },
+    {
+      "name": "프론",
+      "aliases": "프론",
+      "category": "무기",
+      "price": 0.0,
+      "minPrice": null,
+      "maxPrice": null,
+      "note": "강화·품질별 편차 큼 (직접 입력 권장)"
+    },
+    {
+      "name": "오빌",
+      "aliases": "오빌",
+      "category": "무기",
+      "price": 0.0,
+      "minPrice": null,
+      "maxPrice": null,
+      "note": "강화·품질별 편차 큼 (직접 입력 권장)"
+    },
+    {
+      "name": "밤낫",
+      "aliases": "밤낫",
+      "category": "재료",
+      "price": 0.0,
+      "minPrice": null,
+      "maxPrice": null,
+      "note": "직접 입력 권장"
+    },
+    {
+      "name": "한철",
+      "aliases": "한철",
+      "category": "재료",
+      "price": 0.0,
+      "minPrice": null,
+      "maxPrice": null,
+      "note": "직접 입력 권장"
+    },
+    {
+      "name": "마핵",
+      "aliases": "마핵",
+      "category": "재료",
+      "price": 0.0,
+      "minPrice": null,
+      "maxPrice": null,
+      "note": "직접 입력 권장"
+    },
+    {
+      "name": "겨우살이 갈고리",
+      "aliases": "겨우살이,갈고리",
+      "category": "스킨",
+      "price": 0.0,
+      "minPrice": null,
+      "maxPrice": null,
+      "note": "2026 크리스마스 이벤트 스킨 (직접 입력 권장)"
+    }
+  ]
+}
